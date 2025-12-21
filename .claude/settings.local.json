@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__MCP_DOCKER__list_directory",
+      "mcp__MCP_DOCKER__list_processes",
+      "mcp__MCP_DOCKER__get_config",
+      "mcp__MCP_DOCKER__set_config_value",
+      "mcp__MCP_DOCKER__start_process",
+      "Bash(python manage.py check:*)",
+      "Bash(python manage.py:*)",
+      "Bash(.venvScriptsActivate.ps1)",
+      "Bash(python -m venv:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(python:*)",
+      "Bash(tasklist:*)"
+    ]
+  }
+}
